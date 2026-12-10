@@ -6,7 +6,7 @@
 using namespace std;
 
 int main() {
-    vector<int> numbers;
+    vector<int>numbers;
 
     // Lambda expression for storing data
     auto store = [&](int n) {
