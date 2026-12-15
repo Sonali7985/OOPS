@@ -26,3 +26,4 @@ int main() {
 
     return 0;
 }
+// program to demonstrate the use of static member variable in C++
