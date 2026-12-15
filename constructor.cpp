@@ -21,3 +21,4 @@ int main(){
     cout<<student1.getName()<<endl;
     return 0;
 }
+// program to demonstrate the use of constructor in C++
