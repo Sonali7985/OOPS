@@ -1,11 +1,12 @@
 #include <bits/stdc++.h>
 #include <vector>
+using namespace std;
 class Item {
     public:
     string type;
     Item(string t ):type(t)
 }
-using namespace std;
+
 
 int main() {
 	// your code goes here
